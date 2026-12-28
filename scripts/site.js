@@ -110,14 +110,21 @@
     enableAnalytics();
   }
 
+  function refuseCookies(){
+    setCookie(CONSENT_COOKIE, '0', CONSENT_MAX_AGE_DAYS);
+    hideBanner();
+  }
+
   window.addEventListener('load', function(){
     const consentGiven = getCookie(CONSENT_COOKIE) === '1';
+    const refuseButton = document.getElementById('cookie-refuse');
+    if (refuseButton) { refuseButton.addEventListener('click', refuseCookies); }
     const button = document.getElementById('cookie-accept');
     if (button) { button.addEventListener('click', acceptCookies); }
     if (consentGiven) {
       hideBanner();
       enableAnalytics();
-    } else {
+    } else if (getCookie(CONSENT_COOKIE) !== '0') {
       showBanner();
     }
   });
