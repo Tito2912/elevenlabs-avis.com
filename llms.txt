@@ -12,7 +12,7 @@ Sommaire des tutoriels français avec liens vers presets, workflows d’automati
 - https://elevenlabs-avis.com/en/blog
 English blog index highlighting weekly automation tips, QA checklists, and deployment playbooks.
 - https://elevenlabs-avis.com/blog-1
-Guide détaillé pour créer une voix IA ElevenLabs en moins de cinq minutes (pas-à-pas FR).
+Guide détaillé pour créer une voix IA ElevenLabs (pas-à-pas FR).
 - https://elevenlabs-avis.com/en/blog-1
 Complete English walkthrough for configuring models, tuning tone, and exporting broadcast-ready voices.
 
