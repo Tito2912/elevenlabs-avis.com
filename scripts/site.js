@@ -145,17 +145,10 @@
         iframe.title = videoTitle;
         iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         iframe.allowFullscreen = true;
-        iframe.loading = 'lazy';
-        wrapper.innerHTML = '';
-        wrapper.appendChild(iframe);
+        wrapper.replaceChildren(iframe);
+        iframe.focus({ preventScroll: true });
       };
       button.addEventListener('click', loadVideo);
-      button.addEventListener('keydown', function(event){
-        if (event.key === 'Enter' || event.key === ' '){
-          event.preventDefault();
-          loadVideo();
-        }
-      });
     });
   }
 
